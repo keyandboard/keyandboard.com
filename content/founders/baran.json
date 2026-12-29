@@ -89,6 +89,30 @@
       ]
     },
     {
+      "slug": "selektor",
+      "name": "Selektör",
+      "tagline": "Flash your headlights at bad traffic — a report assistant and plate-free problem map for drivers in Turkey.",
+      "description": "A mobile-first Turkish web app for what you see on the road. Selektör turns a photo, location and time into a report package for the right official channel, maps traffic problems by city and district, helps you find witnesses with footage of your accident, and sends private, templated messages to a vehicle's owner. Plates are personal data under KVKK, so they never appear on a public page.",
+      "url": "https://selektor.tr",
+      "thumb": null,
+      "cover": "/covers/projects/selektor.jpg",
+      "year": 2026,
+      "coFounders": [],
+      "stack": [
+        "Next.js",
+        "Supabase",
+        "PostGIS",
+        "Tailwind"
+      ],
+      "status": "Live",
+      "accent": "#5fb4ff",
+      "highlights": [
+        "Report package for official channels",
+        "Plate-free problem map",
+        "Accident-witness finder"
+      ]
+    },
+    {
       "slug": "flyingpapers",
       "name": "FlyingPapers",
       "tagline": "The AI-native document collection platform for regulated workflows — visa files, apostilles, contracts.",
