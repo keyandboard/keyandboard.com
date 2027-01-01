@@ -89,6 +89,21 @@
       ]
     },
     {
+      "slug": "padwork",
+      "name": "Padwork",
+      "tagline": "A timing coach for your drum practice pad — see which notes you rush and which you drag.",
+      "description": "A local-first drum practice app for iPhone and the web. Tap the on-screen pad or play a real practice pad into the microphone (experimental): Padwork scores your timing, saves the result on the device and picks the next challenge. Hands-free sessions, five practice paths, English and Turkish. Audio is analyzed on the device and never recorded or uploaded.",
+      "url": null,
+      "thumb": null,
+      "cover": "/covers/projects/padwork.jpg",
+      "year": 2026,
+      "coFounders": [],
+      "stack": ["React", "TypeScript", "Vite", "Capacitor", "Web Audio"],
+      "status": "In development",
+      "accent": "#d6ff3f",
+      "highlights": ["Timing map: early, late or on time", "Hands-free sessions that adapt the tempo", "Local-first: no account, audio stays on device"]
+    },
+    {
       "slug": "selektor",
       "name": "Selektör",
       "tagline": "Flash your headlights at bad traffic — a report assistant and plate-free problem map for drivers in Turkey.",
