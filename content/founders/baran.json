@@ -218,13 +218,13 @@
       ]
     },
     {
-      "slug": "adhd-os",
-      "name": "adhd-os",
-      "tagline": "A voice-note and task management mobile app built specifically for ADHD brains.",
-      "description": "React Native app with voice-note capture, structured task flows, and a UX designed around ADHD cognitive patterns — low friction capture, minimal context-switching, and progressive disclosure. Built with Expo Router and Supabase.",
+      "slug": "nibli",
+      "name": "Nibli",
+      "tagline": "Empty your head. Get one thing back. A voice-first task app built for ADHD brains.",
+      "description": "Speak or type everything on your mind. AI slices it into tiny, ordered tasks and Nibli shows them one at a time. Stuck? Shake your phone and the task splits into even smaller steps. No red badges and no guilt. An iPhone app built with Expo and Supabase. Not a medical product.",
       "url": null,
       "thumb": null,
-      "cover": "/covers/projects/adhd-os.svg",
+      "cover": "/covers/projects/nibli.jpg",
       "year": 2026,
       "coFounders": [],
       "stack": [
@@ -234,11 +234,11 @@
         "Zustand"
       ],
       "status": "In development",
-      "accent": "#34d399",
+      "accent": "#FFD03D",
       "highlights": [
-        "Voice-first input",
-        "AI task extraction",
-        "ADHD-optimized UX"
+        "Brain dump by voice or text",
+        "AI slices it into one small task at a time",
+        "Shake when stuck to get smaller steps"
       ]
     },
     {
