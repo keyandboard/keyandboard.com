@@ -89,6 +89,30 @@
       ]
     },
     {
+      "slug": "podium-card",
+      "name": "Podium Card",
+      "tagline": "Your group's league, a card for everyone — a season table and collectible player cards for the friends you play football or padel with.",
+      "description": "A web app for friend groups that play every week. The captain writes down the group once and drops one link in the group chat; nobody installs an app or signs up. Football gets two fair teams and a goals and assists table, padel gets ready Americano and Mexicano pairings, and everyone enters results on their own phone. Every match updates the season table and grows each player's card. Free, in Turkish, English and Spanish.",
+      "url": "https://podiumcard.com",
+      "thumb": null,
+      "cover": "/covers/projects/podium-card.jpg",
+      "year": 2027,
+      "coFounders": [],
+      "stack": [
+        "Next.js",
+        "Postgres",
+        "Drizzle",
+        "Tailwind"
+      ],
+      "status": "Live",
+      "accent": "#ffd23f",
+      "highlights": [
+        "One link, no app, no sign-up",
+        "Fair teams and padel pairings",
+        "A player card that grows all season"
+      ]
+    },
+    {
       "slug": "padwork",
       "name": "Padwork",
       "tagline": "A timing coach for your drum practice pad — see which notes you rush and which you drag.",
@@ -150,30 +174,6 @@
         "Report package for official channels",
         "Plate-free problem map",
         "Accident-witness finder"
-      ]
-    },
-    {
-      "slug": "podium-card",
-      "name": "Podium Card",
-      "tagline": "Your group's league, a card for everyone — a season table and collectible player cards for the friends you play football or padel with.",
-      "description": "A web app for friend groups that play every week. The captain writes down the group once and drops one link in the group chat; nobody installs an app or signs up. Football gets two fair teams and a goals and assists table, padel gets ready Americano and Mexicano pairings, and everyone enters results on their own phone. Every match updates the season table and grows each player's card. Free, in Turkish, English and Spanish.",
-      "url": "https://podiumcard.com",
-      "thumb": null,
-      "cover": "/covers/projects/podium-card.jpg",
-      "year": 2026,
-      "coFounders": [],
-      "stack": [
-        "Next.js",
-        "Postgres",
-        "Drizzle",
-        "Tailwind"
-      ],
-      "status": "Live",
-      "accent": "#ffd23f",
-      "highlights": [
-        "One link, no app, no sign-up",
-        "Fair teams and padel pairings",
-        "A player card that grows all season"
       ]
     },
     {
