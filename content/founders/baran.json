@@ -104,6 +104,31 @@
       "highlights": ["Timing map: early, late or on time", "Hands-free sessions that adapt the tempo", "Local-first: no account, audio stays on device"]
     },
     {
+      "slug": "nibli",
+      "name": "Nibli",
+      "tagline": "Empty your head. Get one thing back. A voice-first task app built for ADHD brains.",
+      "description": "Speak or type everything on your mind. AI slices it into tiny, ordered tasks and Nibli shows them one at a time. Stuck? Shake your phone and the task splits into even smaller steps. No red badges and no guilt. An iPhone app built with Expo and Supabase. Not a medical product.",
+      "url": null,
+      "thumb": null,
+      "cover": "/covers/projects/nibli.jpg",
+      "year": 2027,
+      "position": 3,
+      "coFounders": [],
+      "stack": [
+        "React Native",
+        "Expo",
+        "Supabase",
+        "Zustand"
+      ],
+      "status": "In development",
+      "accent": "#FFD03D",
+      "highlights": [
+        "Brain dump by voice or text",
+        "AI slices it into one small task at a time",
+        "Shake when stuck to get smaller steps"
+      ]
+    },
+    {
       "slug": "selektor",
       "name": "Selektör",
       "tagline": "Flash your headlights at bad traffic — a report assistant and plate-free problem map for drivers in Turkey.",
@@ -254,30 +279,6 @@
         "Synchronized daily questions",
         "iOS & Android",
         "Real-time sync"
-      ]
-    },
-    {
-      "slug": "nibli",
-      "name": "Nibli",
-      "tagline": "Empty your head. Get one thing back. A voice-first task app built for ADHD brains.",
-      "description": "Speak or type everything on your mind. AI slices it into tiny, ordered tasks and Nibli shows them one at a time. Stuck? Shake your phone and the task splits into even smaller steps. No red badges and no guilt. An iPhone app built with Expo and Supabase. Not a medical product.",
-      "url": null,
-      "thumb": null,
-      "cover": "/covers/projects/nibli.jpg",
-      "year": 2026,
-      "coFounders": [],
-      "stack": [
-        "React Native",
-        "Expo",
-        "Supabase",
-        "Zustand"
-      ],
-      "status": "In development",
-      "accent": "#FFD03D",
-      "highlights": [
-        "Brain dump by voice or text",
-        "AI slices it into one small task at a time",
-        "Shake when stuck to get smaller steps"
       ]
     },
     {

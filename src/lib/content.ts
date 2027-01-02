@@ -72,6 +72,23 @@ export async function getAllFounders(): Promise<FounderContent[]> {
 }
 
 /**
+ * Newest year first. A project with a `position` (1-based) takes that place
+ * in the list, whatever its year.
+ */
+function arrange(projects: Project[]): Project[] {
+  const byYear = projects
+    .filter((p) => !p.position)
+    .sort((a, b) => b.year - a.year);
+  const pinned = projects
+    .filter((p) => p.position)
+    .sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
+  return pinned.reduce((list, p) => {
+    const index = (p.position ?? 1) - 1;
+    return [...list.slice(0, index), p, ...list.slice(index)];
+  }, byYear);
+}
+
+/**
  * Union view: each project appears once, with all owning founders merged.
  * Project slug is the key. First founder to declare wins for non-list fields;
  * the `founders` array is unioned.
@@ -98,6 +115,6 @@ export async function getUnion(): Promise<{
   }
   return {
     profiles: all.map((f) => f.profile),
-    projects: Array.from(bySlug.values()).sort((a, b) => b.year - a.year),
+    projects: arrange(Array.from(bySlug.values())),
   };
 }

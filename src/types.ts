@@ -15,6 +15,8 @@ export interface Project {
   /** Optional looping clip (mp4) played over `cover`, which doubles as its poster. */
   coverVideo?: string;
   year: number;
+  /** Fixed 1-based place in the union list; without it the year decides. */
+  position?: number;
   coFounders: string[];
   stack: string[];
   status: string;
